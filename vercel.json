@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://sushi-yonekura-kokubuncho.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
